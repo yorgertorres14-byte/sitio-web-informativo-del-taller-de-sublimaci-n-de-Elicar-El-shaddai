@@ -115,7 +115,7 @@ border-radius: 10px;
 .carrusel img {
 flex: 0 0 85%;
 max-width: 90%;
-max-height: 65vh;
+max-height: 50vh;
 object-fit:cover;
 border-radius: 14px;
 scroll-snap-align: center;
